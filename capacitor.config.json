@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.bjjlog",
+  "appName": "BJJ Training Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
